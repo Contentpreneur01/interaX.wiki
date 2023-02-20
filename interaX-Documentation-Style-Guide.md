@@ -9,9 +9,18 @@ Finally, the style guide ensures comprehensive, easy-to-navigate documentation a
 # interaX Documentation Rules and Guidelines
 The following are the rules and guidelines that make up the interaX documentation format.
 
-## Abbreviations and acronyms
+## Use of abbreviations and acronyms
 ### Abbreviations:
 Rule: Do not use abbreviations. If it is necessary, spell out the word and put the abbreviation in brackets ().
 
-### Acronyms:
-Rule: If you perceive that the end users may be 
+### Use of acronyms:
+Rule: Fully spell out an acronym and follow it with the acronym in brackets upon its first mention to aid unfamiliar readers. Use only the acronym afterwards.
+
+### Use of active voice
+Rule: Always write in active voice.
+
+### Use of cross-reference
+Rule: Do not copy text repeatedly. Instead, use a hyperlink to refer to an existing text or clearly direct readers to where they would find the text.
+
+### Use of correct and consistent terminology
+Rule: 
