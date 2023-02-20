@@ -25,4 +25,24 @@ Rule: Do not copy text repeatedly. Instead, use a hyperlink to refer to an exist
 ## 4. Use of correct and consistent terminology
 Rule: Ensure consistent usage, and confirm the accuracy of terminology throughout the document. Verify any uncertain terms to ensure their correctness. If there are multiple acceptable terms for a concept, select one and consistently use it.
 
-## 5. 
+## 5. Conciseness in documentation
+Rule: If possible, omit words or phrases without changing the meaning.
+
+Example: “if you want to receive the news letter to keep you informed…” is unnecessarily wordy. A better way to put it is, “to receive the newsletter, enter your name.”
+
+## 6. Use of simple and short sentences
+Rule: Avoid stuffing phrases with excessive information. Instead, break up long statements into smaller ones. As an alternative, think about using a list or table to properly arrange complex information.
+
+## 7. Use of positive formulations
+Rule: Avoid using negative terms like "not" and "no." They create confusion and hinder understanding.
+
+## 8. Use of conditional sentences
+Rule: In conditional sentences, the conditions come before the statement.
+
+For example, “if you want to proceed, choose next”, not “choose next if you want to proceed”
+
+## 9. 
+
+
+# Note
+Not all rules and guidelines in this style guide apply to every interaX content. Specifically, rules that restrict creativity, humor, and other engaging elements commonly found in forms of writing like blog posts and emails do not apply to such content.
