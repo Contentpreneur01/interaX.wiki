@@ -5,7 +5,7 @@ The interaX documentation style guide is a document that defines the guidelines,
 
 • Information developer/ Technical writer:
 
-The style guide helps technical writers ensure uniformity and clarity in their writing, improving their audience's overall user experience.
+The style guide helps technical writers ensure uniformity and clarity in their writing, improving interaX audience's overall user experience.
 
 • Content editor:
 
@@ -15,17 +15,13 @@ It provides the standards and principles to follow when editing content, maintai
 
 It helps translators understand interaX's specific terminologies and writing style, making the translation process more efficient and precise.
 
-• Software proprietor:
-
-It helps product owners ensure that their product's user interface and experience are consistent and fulfill their target audience's expectations.
-
 • Software developer:
 
-A style guide can provide software developers with a set of guidelines and best practices to follow when writing code, which can improve the readability, maintainability, and overall quality of the code.
+It offers principles and best practices for developing code and improving readability, maintainability, and overall code quality of the interaX application.
 
-• Usability experts (UX):
+• Usability expert (UX):
 
-A style guide can help usability experts ensure that the user experience is consistent across different parts of a product or website, which can improve the overall usability and user satisfaction.
+It ensures consistency of the user experience across different parts of the interaX application and website, thereby increasing overall usability and user satisfaction.
 
 # Importance of the Style Guide
 The interaX documentation style guide is essential for developing and maintaining a recognizable brand identity and efficiently delivering information to the target audience. In addition, the style guide ensures that every written content adheres to the brand personality by providing rules on language and tone.
@@ -44,7 +40,7 @@ Rule: Do not use abbreviations. If it is necessary, spell out the word and put 
 Rule: Fully spell out an acronym and follow it with the acronym in brackets upon its first mention to aid unfamiliar readers. Use only the acronym afterwards.
 
 ## 2. Use of active voice
-Rule: Always write in active voice.
+Rule: Always write in active voice. If appropriate with content type, address readers with "you".
 
 ## 3. Use of cross-reference and repetition
 General rule:
@@ -57,7 +53,17 @@ Rule: Do not copy text repeatedly. Instead, use a hyperlink to refer to an exist
 Rule: Do not be redundant.
 
 ## 4. Use of correct and consistent terminology
-Rule: Ensure consistent usage, and confirm the accuracy of terminology throughout the document. Verify any uncertain terms to ensure their correctness. If there are multiple acceptable terms for a concept, select one and consistently use it.
+Rules: 
+
+• Ensure consistent usage, and confirm the accuracy of terminology throughout the document.
+
+• Verify any uncertain terms to ensure their correctness.
+
+• If there are multiple acceptable terms for a concept, select one and consistently use it.
+
+• Do not invent your terms. Do not use umbrella terms; that is, the same word, multiple meanings.
+
+• Discuss terminologies with the software developer, usability expert.
 
 ## 5. Conciseness in documentation
 Rule: If possible, omit words or phrases without changing the meaning.
@@ -80,8 +86,8 @@ Rule: Use only present simple tense. It expresses clarity more by reducing ambig
 
 For example, "after clicking start, it takes you to the welcome page" not "after clicking start, it will take you to the welcome page".
 
-## 10. Use of slangs
-Rule: Do not use slangs, pidgin or street words in content.
+## 10. Use of slangs, proverbs and idioms
+Rule: Do not use slangs, pidgin, street words, proverbs and idioms in content.
 
 ## 11. Importance of chronology and the what and how
 General rule: Always arrange texts in a chronological order.
@@ -123,8 +129,57 @@ Rule: Without excess, always use visuals to illustrate functional and task based
 
 •	Schemes, etc.
 
-## 15. Confused?
+## 15. Use of tools
+Rule: Use Grammarly to proofread documents before submitting them as final drafts.
+
+## 16. Use of English
+Rule: Write all interaX content in British English.
+
+## 17. Use of contractions
+Rule: Avoid using contractions, always write in full.
+
+For example, can't, mustn't.
+
+## 18. Use of can/may and must/must not/should/should not/may not
+General rule: Always use precise verbs.
+
+### 18.1. Can/ may
+• Can: Implies possibility for user or system
+
+• May: Implies possible outcome or state
+
+Rule: Be precise and direct.
+
+For example, "save, import, erase, click"
+
+### 18.2. Must/must not/should/should not/may not
+• must = an absolute requirement
+
+• must not = “shall not” – absolute prohibition
+
+• should = “recommended” – there may still exist valid reasons in some particular circumstances to ignore a particular item
+
+• should not = “not recommended”
+
+• may = “optional” – you can choose whether to implement this action or not
+
+## 19. Use of humour
+Rule: Avoid using humour in your content as it may be offensive in another cultural context.
+
+## 20. Gender appropriation
+Rule: Never assume the gender of interaX users. Always use him or her, his or hers.
+
+## 2. Confused?
 Rule: Whenever you are uncertain or confused, always use: search engines, a dictionary, or consult colleagues and supervisors.
+
+# Qualities interaX Documentations Must Have
+## 1. Good organisation
+interaX content must be well structured using 
+## 2. Conciseness
+## 3. Precision
+## 4. Comprehensive
+terminology
+## 5. 
 
 # Note
 Not all rules and guidelines in this style guide apply to every interaX content. Specifically, rules that restrict creativity, humor, and other engaging elements commonly found in forms of writing like blog posts and emails do not apply to such content.
