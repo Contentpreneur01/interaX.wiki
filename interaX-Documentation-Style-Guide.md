@@ -10,6 +10,7 @@ Finally, the style guide ensures comprehensive, easy-to-navigate documentation a
 The following are the rules and guidelines that make up the interaX documentation format.
 
 ## 1. Use of abbreviations and acronyms
+
 ### 1.1 Abbreviations:
 Rule: Do not use abbreviations. If it is necessary, spell out the word and put the abbreviation in brackets ().
 
@@ -19,8 +20,15 @@ Rule: Fully spell out an acronym and follow it with the acronym in brackets upon
 ## 2. Use of active voice
 Rule: Always write in active voice.
 
-## 3. Use of cross-reference
+## 3. Use of cross-reference and repetition
+General rule:
+Do not repeat texts unnecessarily.
+
+### 3.1 Cross-reference:
 Rule: Do not copy text repeatedly. Instead, use a hyperlink to refer to an existing text or clearly direct readers to where they would find the text.
+
+### 3.2 Repetition:
+Rule: Do not be redundant.
 
 ## 4. Use of correct and consistent terminology
 Rule: Ensure consistent usage, and confirm the accuracy of terminology throughout the document. Verify any uncertain terms to ensure their correctness. If there are multiple acceptable terms for a concept, select one and consistently use it.
@@ -41,8 +49,46 @@ Rule: In conditional sentences, the conditions come before the statement.
 
 For example, “if you want to proceed, choose next”, not “choose next if you want to proceed”
 
-## 9. 
+## 9. Use of tenses
+Rule: Use only present simple tense. It expresses clarity more by reducing ambiguity and helps create a sense of immediacy.
 
+For example, "after clicking start, it takes you to the welcome page" not "after clicking start, it will take you to the welcome page".
+
+## 10. Use of slangs
+Rule: Do not use slangs, pidgin or street words in content.
+
+## 11. Importance of chronology and the what and how
+General rule: Always arrange texts in a chronological order.
+
+### 11.1 Chronology:
+Rule: When explaining a process, always ensure you write the steps in the right order.
+
+For example, “enter address, then click next”, not “click next after entering address”
+
+### 11.2 What and how
+Rule: Explain the "what" before the "how", it helps the end users understand what they are working with and better understand the task they are about to carry out.
+
+## 12. Prejudice and stereotypes
+Rule: No content should ever be stereotypic neither should it connote prejudice towards a gender, culture, age group, or race.
+
+## 13. Use of structure
+Rule: Always structure your content in the following order:
+•	Headings
+•	Paragraphs
+•	Sections
+•	Tables
+•	Bulleted lists
+•	Number lists
+
+## 14. Use of visuals
+Rule: Without excess, always use visuals to illustrate functional and task based documentation. Types of visuals permitted are:
+•	Graphics
+•	Screenshots
+•	Diagrams
+•	Schemes, etc.
+
+## 15. Confused?
+Rule: Whenever you are uncertain or confused, always use: search engines, a dictionary, or consult colleagues and supervisors.
 
 # Note
 Not all rules and guidelines in this style guide apply to every interaX content. Specifically, rules that restrict creativity, humor, and other engaging elements commonly found in forms of writing like blog posts and emails do not apply to such content.
