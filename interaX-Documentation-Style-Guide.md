@@ -183,8 +183,11 @@ Conciseness is an essential quality for interaX content because it helps to comm
 All interaX content must be precise. They must have:
 
 • true information
+
 • correct and consistent terminology
+
 • correct navigation paths
+
 • correct product or component names
 
 ## 4. Comprehensive
