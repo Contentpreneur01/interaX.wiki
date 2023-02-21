@@ -177,14 +177,24 @@ Rule: Whenever you are uncertain or confused, always use: search engines, a dict
 interaX content must be well structured using the guidelines provided in the interaX documentation rules and guidelines, [number 13](https://github.com/Contentpreneur01/interaX/wiki/interaX-Documentation-Style-Guide#13-use-of-structure).
 
 ## 2. Conciseness
+Conciseness is an essential quality for interaX content because it helps to communicate information clearly and effectively.
 
 ## 3. Precision
+All interaX content must be precise. They must have:
+
+• true information
+• correct and consistent terminology
+• correct navigation paths
+• correct product or component names
 
 ## 4. Comprehensive
-
+All interaX content should provide all the necessary information in clear and concise language, while considering the audience's level of knowledge and familiarity with the topic.
 
 ## 5. Visual
-Every content must explain and illustrate ideas and actions in the best possible way. This means adopting visual content as listed in the interaX documentation rules and guidelines, [number 13] (https://github.com/Contentpreneur01/interaX/wiki/interaX-Documentation-Style-Guide#14-use-of-visuals).
+Every content must explain and illustrate ideas and actions in the best possible way. This means adopting visual content as listed in the interaX documentation rules and guidelines, [number 14](https://github.com/Contentpreneur01/interaX/wiki/interaX-Documentation-Style-Guide#14-use-of-visuals).
+
+## 6. Consistency
+Consistency is crucial in defining interaX's identity and reputation. Furthermore, to make interaX recognizable, every interaX content must follow the style guide, thereby inspiring trust and confidence in users through continuous use of similar language, tone, and layout throughout all documentation.
 
 # Note
 Not all rules and guidelines in this style guide apply to every interaX content. Specifically, rules that restrict creativity, humour, and other engaging elements commonly found in forms of writing like blog posts and emails do not apply to such content.
