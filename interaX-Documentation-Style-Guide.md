@@ -174,7 +174,7 @@ Rule: Whenever you are uncertain or confused, always use: search engines, a dict
 
 # Qualities interaX Documentations Must Have
 ## 1. Good organisation
-interaX content must be well structured using 
+interaX content must be well structured using the guidelines provided in interaX documentation rules and guidelines, number 13[https://github.com/Contentpreneur01/interaX/wiki/interaX-Documentation-Style-Guide#13-use-of-structure].
 ## 2. Conciseness
 ## 3. Precision
 ## 4. Comprehensive
@@ -182,4 +182,4 @@ terminology
 ## 5. 
 
 # Note
-Not all rules and guidelines in this style guide apply to every interaX content. Specifically, rules that restrict creativity, humor, and other engaging elements commonly found in forms of writing like blog posts and emails do not apply to such content.
+Not all rules and guidelines in this style guide apply to every interaX content. Specifically, rules that restrict creativity, humour, and other engaging elements commonly found in forms of writing like blog posts and emails do not apply to such content.
