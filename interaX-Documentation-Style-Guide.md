@@ -1,6 +1,32 @@
 # What is the interaX Documentation Style Guide?
 The interaX documentation style guide is a document that defines the guidelines, standards, and best practices for creating consistent and compelling written content within the interaX brand.
 
+# Who requires the style guide?
+
+• Information developer/ Technical writer:
+
+The style guide helps technical writers ensure uniformity and clarity in their writing, improving their audience's overall user experience.
+
+• Content editor:
+
+It provides the standards and principles to follow when editing content, maintaining consistency and improving the quality of the information they are reviewing.
+
+• Translator:
+
+It helps translators understand interaX's specific terminologies and writing style, making the translation process more efficient and precise.
+
+• Software proprietor:
+
+It helps product owners ensure that their product's user interface and experience are consistent and fulfill their target audience's expectations.
+
+• Software developer:
+
+A style guide can provide software developers with a set of guidelines and best practices to follow when writing code, which can improve the readability, maintainability, and overall quality of the code.
+
+• Usability experts (UX):
+
+A style guide can help usability experts ensure that the user experience is consistent across different parts of a product or website, which can improve the overall usability and user satisfaction.
+
 # Importance of the Style Guide
 The interaX documentation style guide is essential for developing and maintaining a recognizable brand identity and efficiently delivering information to the target audience. In addition, the style guide ensures that every written content adheres to the brand personality by providing rules on language and tone.
 
@@ -73,18 +99,28 @@ Rule: No content should ever be stereotypic neither should it connote prejudice 
 
 ## 13. Use of structure
 Rule: Always structure your content in the following order:
+
 •	Headings
+
 •	Paragraphs
+
 •	Sections
+
 •	Tables
+
 •	Bulleted lists
+
 •	Number lists
 
 ## 14. Use of visuals
 Rule: Without excess, always use visuals to illustrate functional and task based documentation. Types of visuals permitted are:
+
 •	Graphics
+
 •	Screenshots
+
 •	Diagrams
+
 •	Schemes, etc.
 
 ## 15. Confused?
