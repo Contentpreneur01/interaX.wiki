@@ -1,5 +1,17 @@
 # Table of content
-1. [
+1. [What is the interaX Documentation Style Guide?](#What-is-the-interaX-Documentation-Style-Guide-?)
+2. [Who requires the style guide?](#Who-requires-the-style-guide-?)
+3. [Importance of the Style Guide](#Importance-of-the-Style-Guide)
+4. [interaX Documentation Rules and Guidelines](#interaX-Documentation-Rules-and-Guidelines)
+
+   4.1 [Use of abbreviations and acronyms](#Use-of-abbreviations-and-acronyms)
+   4.2 [Use of active voice](#Use-of-active-voice)
+   4.3
+   4.3
+   4.3
+   4.3
+   4.3
+   4.3
 
 # What is the interaX Documentation Style Guide?
 The interaX documentation style guide is a document that defines the guidelines, standards, and best practices for creating consistent and compelling written content within the interaX brand.
