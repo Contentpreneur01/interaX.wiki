@@ -1,3 +1,6 @@
+# Table of content
+1. [
+
 # What is the interaX Documentation Style Guide?
 The interaX documentation style guide is a document that defines the guidelines, standards, and best practices for creating consistent and compelling written content within the interaX brand.
 
