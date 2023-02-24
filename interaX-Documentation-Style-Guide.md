@@ -5,26 +5,48 @@
 4. [interaX Documentation Rules and Guidelines](#interaX-Documentation-Rules-and-Guidelines)
 
    4.1 [Use of abbreviations and acronyms](#Use-of-abbreviations-and-acronyms)
-   4.2 [Use of active voice](#Use-of-active-voice)
-   4.3
-   4.4
-   4.5
-   4.6
-   4.7
-   4.8
-   4.9
-   4.10
-   4.11
-   4.12
-   4.13
-   4.14
-   4.15
-   4.16
-   4.17
-   4.18
-   4.19
-   4.20
 
+   4.2 [Use of active voice](#Use-of-active-voice)
+
+   4.3 [Use of cross-reference and repetition](#Use-of-cross-reference-and-repetition)
+
+   4.4 [Use of correct and consistent terminology](#Use-of-correct-and-consistent-terminology)
+
+   4.5 [Conciseness in documentation](#Conciseness-in-documentation)
+
+   4.6 [Use of simple and short sentences](#Use-of-simple-and-short-sentences)
+
+   4.7 [Use of positive formulations](#Use-of-positive-formulations)
+
+   4.8 [Use of conditional sentences](#Use -of-conditional-sentences)
+
+   4.9 [Use of tenses](#Use-of-tenses)
+
+   4.10 [Use of slangs, proverbs and idioms](#Use-of-slangs-,-proverbs-and-idioms)
+
+   4.11 [Importance of chronology and the what and how](#Importance-of-chronology-and-the-what-and-how)
+
+   4.12 [Prejudice and stereotypes](#Prejudice-and-stereotypes)
+
+   4.13 [Use of structure](#Use-of-structure)
+
+   4.14 [Use of visuals](#Use-of-visuals)
+
+   4.15 [Use of tools](#Use-of-tools)
+
+   4.16 [Use of English](#Use-of-English)
+
+   4.17 [Use of contractions](#Use-of-contractions)
+
+   4.18 [Use of can/may and must/must not/should/should not/may not](#Use-of-can-/-may-and-must-/-must-not-/-should-/-should-not-/-may-not)
+
+   4.19 [Use of humour](#Use-of-humour)
+
+   4.20 [Gender appropriation](#Gender-appropriation)
+
+   4.21 [Confused](#Confused?)
+
+5. [Qualities interaX Documentations Must Have](#Qualities-interaX-Documentations-Must-Have)
 
 # What is the interaX Documentation Style Guide?
 The interaX documentation style guide is a document that defines the guidelines, standards, and best practices for creating consistent and compelling written content within the interaX brand.
@@ -197,7 +219,7 @@ Rule: Avoid using humour in your content as it may be offensive in another cultu
 ## 20. Gender appropriation
 Rule: Never assume the gender of interaX users. Always use him or her, his or hers.
 
-## 2. Confused?
+## 21. Confused?
 Rule: Whenever you are uncertain or confused, always use: search engines, a dictionary, or consult colleagues and supervisors.
 
 # Qualities interaX Documentations Must Have
