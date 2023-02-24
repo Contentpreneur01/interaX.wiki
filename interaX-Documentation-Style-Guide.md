@@ -1,50 +1,50 @@
 # Table of content
-1. [What is the interaX Documentation Style Guide?](#What-is-the-interaX-Documentation-Style-Guide-?)
-2. [Who requires the style guide?](#Who-requires-the-style-guide-?)
+1. [What is the interaX Documentation Style Guide?](#What-is-the-interaX-Documentation-Style-Guide)
+2. [Who requires the style guide?](#Who-requires-the-style-guide)
 3. [Importance of the Style Guide](#Importance-of-the-Style-Guide)
 4. [interaX Documentation Rules and Guidelines](#interaX-Documentation-Rules-and-Guidelines)
 
-   4.1 [Use of abbreviations and acronyms](#Use-of-abbreviations-and-acronyms)
+   4.1 [Use of abbreviations and acronyms](#1-Use-of-abbreviations-and-acronyms)
 
-   4.2 [Use of active voice](#Use-of-active-voice)
+   4.2 [Use of active voice](#2-Use-of-active-voice)
 
-   4.3 [Use of cross-reference and repetition](#Use-of-cross-reference-and-repetition)
+   4.3 [Use of cross-reference and repetition](#3-Use-of-cross-reference-and-repetition)
 
-   4.4 [Use of correct and consistent terminology](#Use-of-correct-and-consistent-terminology)
+   4.4 [Use of correct and consistent terminology](#4-Use-of-correct-and-consistent-terminology)
 
-   4.5 [Conciseness in documentation](#Conciseness-in-documentation)
+   4.5 [Conciseness in documentation](#5-Conciseness-in-documentation)
 
-   4.6 [Use of simple and short sentences](#Use-of-simple-and-short-sentences)
+   4.6 [Use of simple and short sentences](#6-Use-of-simple-and-short-sentences)
 
-   4.7 [Use of positive formulations](#Use-of-positive-formulations)
+   4.7 [Use of positive formulations](#7-Use-of-positive-formulations)
 
-   4.8 [Use of conditional sentences](#Use-of-conditional-sentences)
+   4.8 [Use of conditional sentences](#8-Use-of-conditional-sentences)
 
-   4.9 [Use of tenses](#Use-of-tenses)
+   4.9 [Use of tenses](#9-Use-of-tenses)
 
-   4.10 [Use of slangs, proverbs and idioms](#Use-of-slangs-,-proverbs-and-idioms)
+   4.10 [Use of slangs, proverbs and idioms](#10-Use-of-slangs-proverbs-and-idioms)
 
-   4.11 [Importance of chronology and the what and how](#Importance-of-chronology-and-the-what-and-how)
+   4.11 [Importance of chronology and the what and how](#11-Importance-of-chronology-and-the-what-and-how)
 
-   4.12 [Prejudice and stereotypes](#Prejudice-and-stereotypes)
+   4.12 [Prejudice and stereotypes](#12-Prejudice-and-stereotypes)
 
-   4.13 [Use of structure](#Use-of-structure)
+   4.13 [Use of structure](#13-Use-of-structure)
 
-   4.14 [Use of visuals](#Use-of-visuals)
+   4.14 [Use of visuals](#14-Use-of-visuals)
 
-   4.15 [Use of tools](#Use-of-tools)
+   4.15 [Use of tools](#15-Use-of-tools)
 
-   4.16 [Use of English](#Use-of-English)
+   4.16 [Use of English](#16-Use-of-English)
 
-   4.17 [Use of contractions](#Use-of-contractions)
+   4.17 [Use of contractions](#17-Use-of-contractions)
 
-   4.18 [Use of can/may and must/must not/should/should not/may not](#Use-of-can-/-may-and-must-/-must-not-/-should-/-should-not-/-may-not)
+   4.18 [Use of can/may and must/must not/should/should not/may not](#18-Use-of-can-may-and-must-must-not-should-should-not-may-not)
 
-   4.19 [Use of humour](#Use-of-humour)
+   4.19 [Use of humour](#19-Use-of-humour)
 
-   4.20 [Gender appropriation](#Gender-appropriation)
+   4.20 [Gender appropriation](#20-Gender-appropriation)
 
-   4.21 [Confused](#Confused?)
+   4.21 [Confused?](#21-Confused?)
 
 5. [Qualities interaX Documentations Must Have](#Qualities-interaX-Documentations-Must-Have)
 
