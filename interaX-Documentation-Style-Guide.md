@@ -38,15 +38,16 @@
 
    4.17 [Use of contractions](#17-Use-of-contractions)
 
-   4.18 [Use of can/may and must/must not/should/should not/may not](#18-Use-of-can-may-and-must-must-not-should-should-not-may-not)
+   4.18 [Use of can/may and must/must not/should/should not/may not](#18-Use-of-canmay-and-mustmust-notshouldshould-notmay-not)
 
    4.19 [Use of humour](#19-Use-of-humour)
 
    4.20 [Gender appropriation](#20-Gender-appropriation)
 
-   4.21 [Confused?](#21-Confused?)
+   4.21 [Confused?](#21-Confused)
 
 5. [Qualities interaX Documentations Must Have](#Qualities-interaX-Documentations-Must-Have)
+6. [Note](#Note)
 
 # What is the interaX Documentation Style Guide?
 The interaX documentation style guide is a document that defines the guidelines, standards, and best practices for creating consistent and compelling written content within the interaX brand.
