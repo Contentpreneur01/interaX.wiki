@@ -18,7 +18,7 @@
 
    4.7 [Use of positive formulations](#Use-of-positive-formulations)
 
-   4.8 [Use of conditional sentences](#Use -of-conditional-sentences)
+   4.8 [Use of conditional sentences](#Use-of-conditional-sentences)
 
    4.9 [Use of tenses](#Use-of-tenses)
 
