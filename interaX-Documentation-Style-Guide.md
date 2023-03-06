@@ -54,23 +54,23 @@ The interaX documentation style guide is a document that defines the guidelines,
 
 # Who requires the style guide?
 
-- Information developer/ Technical writer:
+- ### Information developer/ Technical writer:
 
 The style guide helps technical writers ensure uniformity and clarity in their writing, improving interaX audience's overall user experience.
 
-- Content editor:
+- ### Content editor:
 
 It provides the standards and principles to follow when editing content, maintaining consistency and improving the quality of the information they are reviewing.
 
-- Translator:
+- ### Translator:
 
 It helps translators understand interaX's specific terminologies and writing style, making the translation process more efficient and precise.
 
-- Software developer:
+- ### Software developer:
 
 It offers principles and best practices for developing code and improving readability, maintainability, and overall code quality of the interaX application.
 
-- Usability expert (UX):
+- ### Usability expert (UX):
 
 It ensures consistency of the user experience across different parts of the interaX application and website, thereby increasing overall usability and user satisfaction.
 
@@ -106,15 +106,15 @@ Rule: Do not be redundant.
 ## 4. Use of correct and consistent terminology
 Rules: 
 
-• Ensure consistent usage, and confirm the accuracy of terminology throughout the document.
+- Ensure consistent usage, and confirm the accuracy of terminology throughout the document.
 
-• Verify any uncertain terms to ensure their correctness.
+- Verify any uncertain terms to ensure their correctness.
 
-• If there are multiple acceptable terms for a concept, select one and consistently use it.
+- If there are multiple acceptable terms for a concept, select one and consistently use it.
 
-• Do not invent your terms. Do not use umbrella terms; that is, the same word, multiple meanings.
+- Do not invent your terms. Do not use umbrella terms; that is, the same word, multiple meanings.
 
-• Discuss terminologies with the software developer, usability expert.
+- Discuss terminologies with the software developer, usability expert.
 
 ## 5. Conciseness in documentation
 Rule: If possible, omit words or phrases without changing the meaning.
@@ -157,28 +157,28 @@ Rule: No content should ever be stereotypic neither should it connote prejudice 
 ## 13. Use of structure
 Rule: Always structure your content in the following order:
 
-•	Headings
+- Headings
 
-•	Paragraphs
+- Paragraphs
 
-•	Sections
+- Sections
 
-•	Tables
+- Tables
 
-•	Bulleted lists
+- Bulleted lists
 
-•	Number lists
+- Number lists
 
 ## 14. Use of visuals
 Rule: Without excess, always use visuals to illustrate functional and task based documentation. Types of visuals permitted are:
 
-•	Graphics
+- Graphics
 
-•	Screenshots
+- Screenshots
 
-•	Diagrams
+- Diagrams
 
-•	Schemes, etc.
+- Schemes, etc.
 
 ## 15. Use of tools
 Rule: Use Grammarly to proofread documents before submitting them as final drafts.
@@ -195,24 +195,19 @@ For example, can't, mustn't.
 General rule: Always use precise verbs.
 
 - ### 18.1. Can/ may
-• Can: Implies possibility for user or system
-
-• May: Implies possible outcome or state
+   - Can: Implies possibility for user or system
+   - May: Implies possible outcome or state
 
 Rule: Be precise and direct.
 
 For example, "save, import, erase, click"
 
 - ### 18.2. Must/must not/should/should not/may not
-• must = an absolute requirement
-
-• must not = “shall not” – absolute prohibition
-
-• should = “recommended” – there may still exist valid reasons in some particular circumstances to ignore a particular item
-
-• should not = “not recommended”
-
-• may = “optional” – you can choose whether to implement this action or not
+   - must = an absolute requirement
+   - must not = “shall not” – absolute prohibition
+   - should = “recommended” – there may still exist valid reasons in some particular circumstances to ignore a particular item
+   - should not = “not recommended”
+   - may = “optional” – you can choose whether to implement this action or not
 
 ## 19. Use of humour
 Rule: Avoid using humour in your content as it may be offensive in another cultural context.
@@ -233,13 +228,13 @@ Conciseness is an essential quality for interaX content because it helps to comm
 ## 3. Precision
 All interaX content must be precise. They must have:
 
-• true information
+- true information
 
-• correct and consistent terminology
+- correct and consistent terminology
 
-• correct navigation paths
+- correct navigation paths
 
-• correct product or component names
+- correct product or component names
 
 ## 4. Comprehensive
 All interaX content should provide all the necessary information in clear and concise language, while considering the audience's level of knowledge and familiarity with the topic.
