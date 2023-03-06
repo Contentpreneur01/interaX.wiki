@@ -54,23 +54,23 @@ The interaX documentation style guide is a document that defines the guidelines,
 
 # Who requires the style guide?
 
-• Information developer/ Technical writer:
+- Information developer/ Technical writer:
 
 The style guide helps technical writers ensure uniformity and clarity in their writing, improving interaX audience's overall user experience.
 
-• Content editor:
+- Content editor:
 
 It provides the standards and principles to follow when editing content, maintaining consistency and improving the quality of the information they are reviewing.
 
-• Translator:
+- Translator:
 
 It helps translators understand interaX's specific terminologies and writing style, making the translation process more efficient and precise.
 
-• Software developer:
+- Software developer:
 
 It offers principles and best practices for developing code and improving readability, maintainability, and overall code quality of the interaX application.
 
-• Usability expert (UX):
+- Usability expert (UX):
 
 It ensures consistency of the user experience across different parts of the interaX application and website, thereby increasing overall usability and user satisfaction.
 
@@ -84,10 +84,10 @@ The following are the rules and guidelines that make up the interaX documentatio
 
 ## 1. Use of abbreviations and acronyms
 
-### 1.1 Abbreviations:
+- ### 1.1 Abbreviations:
 Rule: Do not use abbreviations. If it is necessary, spell out the word and put the abbreviation in brackets ().
 
-### 1.2 Use of acronyms:
+- ### 1.2 Use of acronyms:
 Rule: Fully spell out an acronym and follow it with the acronym in brackets upon its first mention to aid unfamiliar readers. Use only the acronym afterwards.
 
 ## 2. Use of active voice
@@ -97,10 +97,10 @@ Rule: Always write in active voice. If appropriate with content type, address re
 General rule:
 Do not repeat texts unnecessarily.
 
-### 3.1 Cross-reference:
+- ### 3.1 Cross-reference:
 Rule: Do not copy text repeatedly. Instead, use a hyperlink to refer to an existing text or clearly direct readers to where they would find the text.
 
-### 3.2 Repetition:
+- ### 3.2 Repetition:
 Rule: Do not be redundant.
 
 ## 4. Use of correct and consistent terminology
@@ -143,12 +143,12 @@ Rule: Do not use slangs, pidgin, street words, proverbs and idioms in content.
 ## 11. Importance of chronology and the what and how
 General rule: Always arrange texts in a chronological order.
 
-### 11.1 Chronology:
+- ### 11.1 Chronology:
 Rule: When explaining a process, always ensure you write the steps in the right order.
 
 For example, “enter address, then click next”, not “click next after entering address”
 
-### 11.2 What and how
+- ### 11.2 What and how
 Rule: Explain the "what" before the "how", it helps the end users understand what they are working with and better understand the task they are about to carry out.
 
 ## 12. Prejudice and stereotypes
@@ -194,7 +194,7 @@ For example, can't, mustn't.
 ## 18. Use of can/may and must/must not/should/should not/may not
 General rule: Always use precise verbs.
 
-### 18.1. Can/ may
+- ### 18.1. Can/ may
 • Can: Implies possibility for user or system
 
 • May: Implies possible outcome or state
@@ -203,7 +203,7 @@ Rule: Be precise and direct.
 
 For example, "save, import, erase, click"
 
-### 18.2. Must/must not/should/should not/may not
+- ### 18.2. Must/must not/should/should not/may not
 • must = an absolute requirement
 
 • must not = “shall not” – absolute prohibition
